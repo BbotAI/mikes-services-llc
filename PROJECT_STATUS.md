@@ -1,6 +1,6 @@
 # Mike's Services LLC — Project Status
 
-**Last updated:** 2026-11-15
+**Last updated:** 2026-12-03
 **Live:** https://mikeservicesllc.com · Blog https://blog.mikeservicesllc.com
 **Repo:** `BbotAI/mikes-services-llc`, branch `main`, deployed by GitHub Pages
 
@@ -351,6 +351,22 @@ URLs HTTP 200, every blog link on every service page HTTP 200, 0 posts missing a
 service link, 0 duplicate insertions.
 
 ---
+
+## 2026-12-03 — mobile bar: Directions button replaced with Form
+
+Kaleb's request: the floating bottom bar (Call / Text / Directions) sent people
+to 481 E Euclid, which is Mike's equipment yard. He works out of his truck, so
+customers should not drive there. The third button is now **Form** and goes to
+`contact.html#contact-form`.
+
+- All 16 pages: the third `mobile-cta` link changed from the Google Maps
+  directions URL to `<a href="contact.html#contact-form" class="mobile-cta-item">Form</a>`.
+- `contact.html`: the Formspree form got `id="contact-form"` and an inline
+  `scroll-margin-top:100px`, so the sticky header does not cover the first field
+  when the anchor jumps. It is inline, so no styles.css cache bump was needed.
+- **Not changed (scope was the bottom bar only):** the **Get Directions** buttons
+  in the contact block of `index.html` (line ~636) and `contact.html` (line ~197)
+  still route to the yard address. Ask Kaleb before removing those.
 
 ## 2026-11-15 — November report read against fresh GSC, one title change
 
