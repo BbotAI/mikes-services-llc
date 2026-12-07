@@ -1,6 +1,6 @@
 # Mike's Services LLC — Project Status
 
-**Last updated:** 2026-12-03
+**Last updated:** 2026-12-07 (winter push: demo and excavation first; see the 2026-12-07 entry)
 **Live:** https://mikeservicesllc.com · Blog https://blog.mikeservicesllc.com
 **Repo:** `BbotAI/mikes-services-llc`, branch `main`, deployed by GitHub Pages
 
@@ -351,6 +351,87 @@ URLs HTTP 200, every blog link on every service page HTTP 200, 0 posts missing a
 service link, 0 duplicate insertions.
 
 ---
+
+## 2026-12-07: winter push, excavation and demolition first
+
+**START HERE. Mike texted 2026-12-07: going into winter he wants to focus on
+excavation and demolition.** Kaleb then asked for demo to lead: pole barns,
+small houses, barns, sheds and small structures. This replaces the
+septic-first content direction for winter. The septic push worked, so the
+septic pages stay exactly as they are.
+
+### Where the blogs stand
+
+Drafts and all paste-in data (title, permalink, labels, description, alt):
+`blog-drafts/excavation-demo-winter-2026/README.md`. **That folder is gitignored,
+so it exists only on Kaleb's PC and OneDrive.** Kaleb pastes into Blogger by hand.
+Drafts for posts that are live go in its `posted/` folder.
+
+| # | Post | Status |
+|---|---|---|
+| 1 | Can You Excavate in Winter? | Kaleb says a post is **scheduled 2026-12-12** and it is this one. Draft file was deleted by accident and restored |
+| 2 | Winter Demolition in Salina KS | to post |
+| 3 | Pole Barn Demolition and Removal | to post |
+| 4 | Old Barn Demolition | to post |
+| 5 | Small House Demolition | to post |
+| 6 | Garage & Shed Demolition | to post |
+| 7 | Small Structure Demolition | **LIVE 12-07**, GSC indexing requested |
+| 8 | Farmstead Cleanup | to post |
+| 9 | Concrete & Foundation Demo Removal | **LIVE 12-07**, GSC indexing requested. Kaleb changed the title; slug is `concrete-foundation-demo-removal-salina-kansas` |
+| 10 | Frost Line / Water Line Depth | to post, mid January |
+
+The two live posts were checked: photo, alt, logo footer, service links, and
+both cards on blog.html (blog-sync placed them). Kaleb is also posting to
+Mike's Facebook.
+
+### Rules for this content (Kaleb, 2026-12-07)
+
+- **Mike handles permits.** Never tell the customer to call the city or county.
+- Keep the wide price ranges and the link back to the July demo cost post.
+- **Burying debris on the owner's land: leave it in.** Kansas allows it with
+  state approval first, plus written OK from the owner and the city or county,
+  and two feet of cover (K.S.A. 65-3407c). Posts 4 and 8 say so.
+- No long dashes.
+
+### Site change
+
+`demolition.html` permit FAQ (visible text and JSON-LD) now says Mike handles
+the permit. Live and verified.
+
+### What Search Console says (June 7 to Dec 5; small counts, direction only)
+
+- "pole barn pad site preparation service": 115 impressions, position 48.5 on
+  building-pad.html. Post 3 targets pole barn tear-down and links there.
+- Concrete removal: around 5. Home/house demolition: mostly 29 to 41, with
+  "home demolition near me" at 7. Excavation "near me" terms: 4 to 9.
+- Ignore Augusta, Towanda, Andover and Rose Hill: outside his six counties.
+- 28 days to Dec 4: main site 10 clicks / 4,505 impressions (was 17 / 2,220),
+  blog 10 clicks (was 4). sewer-drain-cleaning.html is 2,983 of those
+  impressions with 0 clicks, so do not read the jump as growth.
+
+### What Mike needs going into winter, in order
+
+1. **Kaleb:** post the remaining blogs on the README schedule, and Request
+   Indexing on each.
+2. **Kaleb:** paste the new permit answer into the live July post (House
+   Demolition Cost in Central Kansas). Still the old wording on 12-07; Claude
+   cannot edit Blogger. Replacement: "It depends on where the building sits. In
+   Salina and Abilene, permits are typically required. In rural areas of Ottawa,
+   Lincoln, or Cloud County, requirements vary. Either way, we handle the permit
+   for you before work begins."
+3. **Ask Mike:** does he want small one-building jobs (posts 6, 7)? Is he OK
+   helping with the state burial paperwork (posts 4, 8)? Does he fix frozen
+   water lines, and is 42 inches still his minimum (post 10)? Does he rough in
+   pads in winter and finish later (post 1)?
+4. **Offered, not approved:** move excavation and demo up on the homepage, which
+   still leads with septic. Leave the septic pages alone. Ask Kaleb first.
+5. **After the posts are up:** link the best demo posts from demolition.html as
+   callouts. Cap about five per page.
+6. **Photos:** real demo, pole barn and excavation photos. Larger than 206x206.
+7. **Google Business Profile:** last known blocked in Google's verification.
+   Still the biggest lever for "near me" searches.
+8. **Check mid January:** demolition.html 40.9 and excavation.html 22.7 average
+   position (28 days to Dec 4) are the numbers to beat.
 
 ## 2026-12-03 — mobile bar: Directions button replaced with Form
 
