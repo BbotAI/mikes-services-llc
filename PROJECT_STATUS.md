@@ -23,7 +23,7 @@ Salina, Kansas. Owner-operated, works the equipment himself.
 | Email | mradams@twinvalley.net |
 | Facebook | https://www.facebook.com/share/1j1hJFp5p7/ |
 | Service area | Saline, Ottawa, Lincoln, Dickinson, Ellsworth, Cloud counties |
-| Hours | Mon to Fri 8 to 5, Sat 8 to 12, 24/7 emergency septic (confirmed by Kaleb 2026-10-16) |
+| Hours | Mon to Fri 8 to 5, Sat 8 to 3, 24/7 emergency septic (confirmed by Kaleb 2026-12-11, was Sat 8 to 12) |
 
 **Commercial:** $800 setup (paid) + **$250/month** subscription, two months paid
 as of 2026-09. **Stripe auto-invoices on the 15th of each month.** A monthly SEO
