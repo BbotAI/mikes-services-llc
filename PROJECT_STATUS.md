@@ -1,6 +1,6 @@
 # Mike's Services LLC — Project Status
 
-**Last updated:** 2026-12-07 (winter push: demo and excavation first; see the 2026-12-07 entry)
+**Last updated:** 2026-12-11 (Saturday hours are now 8 to 3 on every page and in the schema, live in 8b341a8). Before that, 2026-12-07 (winter push: demo and excavation first; see the 2026-12-07 entry)
 **Live:** https://mikeservicesllc.com · Blog https://blog.mikeservicesllc.com
 **Repo:** `BbotAI/mikes-services-llc`, branch `main`, deployed by GitHub Pages
 
@@ -592,7 +592,7 @@ The perc test upload (2026-10-16 02:53:50 UTC) missed the 02:53:36 sync run by
 locally to publish it and the excavation upload. That run writes the same
 files and state the Action does.
 
-**Hours, resolved the same day:** Kaleb confirmed **Mon to Fri 8 to 5, Sat 8
+**Hours, resolved the same day (superseded 2026-12-11: Saturday is now 8 to 3):** Kaleb confirmed **Mon to Fri 8 to 5, Sat 8
 to 12, plus 24/7 emergency septic**. The contact page, the footer on every
 page and §1 now match the JSON-LD, which already said this.
 
